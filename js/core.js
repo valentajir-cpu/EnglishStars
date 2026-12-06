@@ -324,9 +324,11 @@
       if (!t.autoEvent || !t.autoEvent.due) return;
       if (SAVE.settings.autoEventsDone.includes(t.id) || t.autoEvent.due < today) return;
       SAVE.settings.events.push({ id: uid(), type: 'memorize', unitId: t.unitId, date: t.autoEvent.due, title: t.title, textId: t.id, done: false, dropClaimed: {} });
+      if (!SAVE.settings.unlockedUnits.includes(t.unitId)) SAVE.settings.unlockedUnits.push(t.unitId); // tema textu odemknout
       SAVE.settings.autoEventsDone.push(t.id); changed = true;
     });
-    if (changed) { Object.values(SAVE.profiles).forEach(pr => { pr.daily = null; }); save(true); }
+    // dnesni mise se NEmazou (jinak by slo ziskat odmeny a Drop podruhe); mise Nazpamet se k nim prida v ensureDaily -> syncMemorizeMissions
+    if (changed) save(true);
   }
   function memorizeEvents() { const t = todayKey(); return (SAVE.settings.events || []).filter(e => e.type === 'memorize' && !e.done && e.date >= t && textById(e.textId)); }
 

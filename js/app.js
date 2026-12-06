@@ -9,7 +9,7 @@
 (function () {
   'use strict';
   /* ---------- 1. VERZE ---------- */
-  window.ES_VERSION = '1.2.0';
+  window.ES_VERSION = '1.2.1';
 
   /* ---------- 2. START ---------- */
   function start() {

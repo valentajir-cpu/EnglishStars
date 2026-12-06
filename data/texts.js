@@ -19,5 +19,23 @@ window.ES_TEXTS = [
     ],
     grammar: ['a peach', 'an apple', 'some bread', 'some carrots'],
     autoEvent: { due: '2026-11-10' }
+  },
+  {
+    id: 'txt-u3-zoo-dialogue',
+    unitId: 'u3-at-the-zoo',
+    title: 'Rozhovor v zoo (Unit 3)',
+    roles: ['Dívka', 'Chlapec'],
+    tomRole: 1,
+    lines: [
+      { r: 0, en: 'Can you guess my favourite animal?', cz: 'Uhodneš moje oblíbené zvíře?' },
+      { r: 1, en: 'Has it got big ears?', cz: 'Má velké uši?' },
+      { r: 0, en: 'Yes, it has.', cz: 'Ano, má.' },
+      { r: 1, en: "It's an elephant. It's my turn. They're yellow and brown.", cz: 'Je to slon. Teď jsem na řadě já. Jsou žlutí a hnědí.' },
+      { r: 0, en: 'Have they got four legs?', cz: 'Mají čtyři nohy?' },
+      { r: 1, en: 'Yes, they have.', cz: 'Ano, mají.' },
+      { r: 0, en: "They're lions.", cz: 'Jsou to lvi.' }
+    ],
+    grammar: ['Has it got…? Yes, it has. / No, it hasn\'t.', 'Have they got…? Yes, they have. / No, they haven\'t.'],
+    autoEvent: { due: '2026-12-07' }
   }
 ];
